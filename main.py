@@ -43,8 +43,8 @@ def main():
 
             for bullet in shots:
                 if bullet.check_collision(asteroid):
-                    asteroid.kill()
                     bullet.kill()
+                    asteroid.split()
 
         for thing in drawable:
             thing.draw(screen)
